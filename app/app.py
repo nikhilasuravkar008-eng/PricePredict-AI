@@ -30,14 +30,17 @@ input_data = pd.DataFrame({
 })
 
 # Predict
-if st.button("Predict Price"):
+if st.button("Predict Amount"):
     
     prediction = model.predict(input_data)
 
-    st.success(f"Predicted Price: ₹ {prediction[0]:,.2f}")
+    st.success(f"Predicted Amount : ₹ {prediction[0]:,.2f}")
 #     git init
 # git add README.md
 # git commit -m "first commit"
 # git branch -M main
 # git remote add origin https://github.com/nikhilasuravkar008-eng/PricePredict-AI.git
+# git push -u origin main
+# git branch -M main
+# git remote add origin YOUR_GITHUB_REPO_LINK
 # git push -u origin main
